@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="MauiApp1/MauiApp1.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+  <Project Path="WebApplication1/WebApplication1.csproj" />
+</Solution>
